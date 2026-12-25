@@ -1,2 +1,11 @@
-# moka-zhan
-My GitHub Profile
+![Hi, I’m Moka — 蓝天白云下，一艘小纸船正扬帆出发](./banner.png)
+
+# 你好，我是湛蓝天
+
+这里记录我从零学编程、探索 AI 和做小工具的过程。
+
+## 我的学习计划
+
+- [x] 创建第一个 GitHub 仓库
+- [ ] 用 Python 写一个小工具
+- [ ] 尝试搭建 AI 助手
